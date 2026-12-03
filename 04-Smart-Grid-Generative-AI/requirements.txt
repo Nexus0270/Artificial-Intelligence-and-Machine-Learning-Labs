@@ -1,0 +1,11 @@
+# PandasAI v3 pins old dependency versions. On Python 3.12+ the first notebook cell
+# installs it without those pins; on Python <= 3.11 this file installs normally.
+pandasai>=3.0.0
+pandasai-litellm
+litellm
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+ipython
